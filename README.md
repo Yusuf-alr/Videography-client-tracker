@@ -1,4 +1,4 @@
-# Video Tracker
+# Videography Client Tracker
 
 A simple client progress tracker for a videography business — like a parcel tracker, but for video projects.
 
@@ -18,7 +18,7 @@ A client enters their unique code (e.g. `VID-7K2Q9X`) and instantly sees where t
 
 1. **Google Sheet** — the business owner keeps one row per client (code, name, project type, shoot status, dates, notes).
 2. **Apps Script API** (`api/Code.gs`) — a small backend published as a web app. It takes a client code from the URL, searches the sheet, and returns only that client's data as JSON.
-3. **Web page** (`index.html`) — the client types their code, the page calls the API with `fetch`, and displays the result.
+3. **Web page** (`index.html`) — the client types their code, the page calls the API with `fetch`, then builds the result on the page: the client's name and project, the shoot status and date, and the delivery date and note.
 
 When the owner updates the sheet, clients see the change straight away — no redeploy needed.
 
@@ -77,7 +77,7 @@ I built this project with an AI coding assistant (Claude), using it deliberately
 **What I wrote myself**
 
 - The API logic in `doGet`: the loop that searches rows, the code comparison, and the found / not-found JSON responses
-- The front-end JavaScript: reading and cleaning the input (`trim`, `toUpperCase`), calling the API with `fetch`, and handling the not-found case
+- The front-end JavaScript: reading and cleaning the input (`trim`, `toUpperCase`), calling the API with `fetch`, handling the not-found case, and building the result with `createElement` / `appendChild`
 - The debugging: testing codes, reading console errors, and adding a marker field to find out which code was running
 - Git setup, commits and pushing to GitHub
 
