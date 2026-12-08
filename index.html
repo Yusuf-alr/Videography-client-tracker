@@ -32,28 +32,31 @@
       } else {
         resultBox.textContent = "";
 
+        const shoot = data.stages[0];
+        const delivery = data.stages[1];
+
         const title = document.createElement("h2");
-        title.textContent = data.name + " — " + data.project;
+        title.textContent = data.client + " — " + data.project;
         resultBox.appendChild(title);
 
         const shootBox = document.createElement("div");
-        shootBox.textContent = "Shoot: " + data.shoot_status;
-        if (data.shoot_date) {
-          shootBox.textContent += " (" + data.shoot_date + ")";
+        shootBox.textContent = "Shoot: " + shoot.status;
+        if (shoot.date) {
+          shootBox.textContent += " (" + shoot.date + ")";
         }
         resultBox.appendChild(shootBox);
 
         const deliveryBox = document.createElement("div");
-        if (data.delivery_date) {
-          deliveryBox.textContent = "Delivery Date: " + data.delivery_date;
+        if (delivery.date) {
+          deliveryBox.textContent = "Delivery Date: " + delivery.date;
         } else {
           deliveryBox.textContent = "Delivery: not scheduled yet.";
         }
         resultBox.appendChild(deliveryBox);
 
-        if (data.delivery_note) {
+        if (delivery.note) {
           const deliveryNote = document.createElement("div");
-          deliveryNote.textContent = "Delivery note: " + data.delivery_note;
+          deliveryNote.textContent = "Delivery note: " + delivery.note;
           resultBox.appendChild(deliveryNote);
         }
       }

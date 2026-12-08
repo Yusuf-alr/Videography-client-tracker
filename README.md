@@ -33,12 +33,13 @@ When the owner updates the sheet, clients see the change straight away — no re
 ```json
 {
   "found": true,
-  "name": "Sarah Mitchell",
+  "code": "VID-7K2Q9X",
+  "client": "Sarah Mitchell",
   "project": "Wedding",
-  "shoot_status": "Done",
-  "shoot_date": "2026-10-18",
-  "delivery_date": "2026-11-14",
-  "delivery_note": "Final video sent by email"
+  "stages": [
+    { "name": "Shoot",    "date": "2026-10-18", "time": "", "note": "",                          "status": "Done" },
+    { "name": "Delivery", "date": "2026-11-14", "time": "", "note": "Final video sent by email" }
+  ]
 }
 ```
 
