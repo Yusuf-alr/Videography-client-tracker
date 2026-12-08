@@ -1,10 +1,10 @@
 # Videography Client Tracker
 
+**Live demo:** [yusufalriyami.pages.dev/track](https://yusufalriyami.pages.dev/track). Try the code `VID-3HWD6R`.
+
 A simple client progress tracker for a videography business — like a parcel tracker, but for video projects.
 
 A client enters their unique code (e.g. `VID-7K2Q9X`) and instantly sees where their project is: whether the shoot is done, when the video will be delivered, and any notes from the business. No login needed.
-
-**Live demo:** [yusufalriyami.pages.dev/track](https://yusufalriyami.pages.dev/track). Try the code `VID-3HWD6R`.
 
 The tracker now runs on my videography website, where it shows each project as a stage timeline. This repo holds the first version I built while learning how APIs work.
 
